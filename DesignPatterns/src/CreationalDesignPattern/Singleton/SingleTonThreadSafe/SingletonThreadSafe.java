@@ -1,7 +1,7 @@
-package CreationalDesignPattern.Singleton;
+package CreationalDesignPattern.Singleton.SingleTonThreadSafe;
 
 /**
- * This class explains Basic implementation of a singleton Design Pattern with  synchronized handling of requests.
+ * This class explains Basic implementation of a singleton Design Pattern with  synchronized method to get the instance one after the other.
  * @author tejasreddy
  */
 public class SingletonThreadSafe {
@@ -17,5 +17,7 @@ public class SingletonThreadSafe {
         }
         return instance;
     }
-
+    public void doSomething(){
+        System.out.println("Doing something with the :"  + this.hashCode());
+    }
 }

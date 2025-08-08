@@ -1,0 +1,15 @@
+// Creation design Pattern
+ 1.Singleton.
+ 2.Builder.
+ 3.Factory.
+ 4. Prototype & registry.
+
+ //Structural design Pattern
+ 1.Flyweight.
+ 2.Decorator.
+ 3.Facade.
+ 4.Adapter.
+
+ // Behavioral design Pattern.
+ 1. Strategy.
+ 2.Observer.
