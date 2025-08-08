@@ -1,0 +1,5 @@
+Totally we have 3 classes which will explain 3 different scenarios .
+
+1) Basic implementation of Singleton design pattern SingletonDesignPattern.
+2) SingleTonThreadSafe for handling multiple request in a queue by using synchronization.
+3) SingleTonDesignMultipleRequests Bill Pugh Singleton Design to handle multiple request without synchronization.
