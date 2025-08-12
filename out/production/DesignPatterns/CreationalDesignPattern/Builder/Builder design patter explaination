@@ -1,0 +1,18 @@
+1. The Builder design pattern is a creational pattern that provides a flexible solution for
+   constructing complex objects step by step. It's particularly useful when you need to create
+   objects with many optional parameters or when the construction process is complex.
+2. Core Concept
+  Instead of using telescoping constructors or setters, the Builder pattern uses a separate Builder
+  class to construct the object step by step, then returns the final product.
+3. Pros of Builder Pattern
+   a) Flexibility: You can create different representations of the same object by using different builders or different construction steps.
+   b) Readable Code: Method chaining makes the code more readable and self-documenting compared to telescoping constructors.
+   c) Immutable Objects: The built objects can be immutable since all values are set during construction.
+   d) Step-by-Step Construction: You can construct objects step by step, defer construction steps, or run steps recursively.
+   e) Parameter Validation: You can validate parameters in the build() method before creating the object.
+   f) Default Values: Easy to provide default values for optional parameters.
+   Cons of Builder Pattern
+   a) Code Complexity: Increases the overall amount of code - you need to create a builder class for each product.
+   b) Memory Overhead: Creates additional objects (builder instances) during construction.
+   c) Not Always Necessary: Overkill for simple objects with few parameters.
+   d) Maintenance: Need to maintain both the product class and builder class when adding new fields.
