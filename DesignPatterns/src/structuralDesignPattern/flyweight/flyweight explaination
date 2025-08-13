@@ -1,0 +1,6 @@
+1. What is the Flyweight Design Pattern?
+   -> The Flyweight Pattern is a structural design pattern used to minimize memory usage by sharing as much data as
+      possible between similar objects.
+
+    ->Instead of creating multiple objects with the same data, you reuse an existing
+      object and change only the external state.
