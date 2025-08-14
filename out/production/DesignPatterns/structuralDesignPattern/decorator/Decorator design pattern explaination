@@ -1,0 +1,6 @@
+1. What is the Decorator Design Pattern?
+
+    -> The Decorator Pattern is a structural design pattern that lets you dynamically add new
+       responsibilities (features) to an object without altering its structure.
+
+    -> It wraps the original object in a new object that adds the extra behavior.
