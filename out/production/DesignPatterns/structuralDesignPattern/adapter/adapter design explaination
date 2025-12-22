@@ -1,0 +1,6 @@
+1. What is the Adapter Design Pattern?
+    -> Type: Structural Design Pattern
+
+    -> Purpose: Allows incompatible interfaces to work together.
+
+    -> Works as a bridge between two incompatible classes without changing their code.
